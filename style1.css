@@ -45,3 +45,30 @@ li a:focus {
 li a[aria-current="page"] {
   background-color: #374151;
 }
+figure {
+    margin: 0 auto;
+    text-align: center;
+}
+
+figure img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25%;
+    display: block;
+    margin: 0 auto;
+}
+.code-editor {
+    background-gradient: linear-gradient(to bottom, #0060f981, #ffffff);
+    padding: 20px;
+    border-radius: 5px;
+    font-family:serif;
+    white-space: pre-wrap; /* Preserve whitespace and line breaks */
+    overflow-x: auto; /* Add horizontal scroll if needed */
+}
